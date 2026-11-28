@@ -1,0 +1,59 @@
+{
+  "coefficients": [
+    0.2863374516901094,
+    0.7314329385049021,
+    1.0600241679099744,
+    0.1141153718743515,
+    -0.0044042474339071516,
+    0.019014778287755652,
+    0.13638827609237594,
+    0.18252970682998104,
+    -3.717915301550406e-11,
+    -0.058302883861471394,
+    0.002967930048347782,
+    0.05533495367731178,
+    -0.000726167356561579,
+    0.03385678535398116,
+    0.02845148561949792,
+    0.03367524364653924,
+    -0.12236204165712782,
+    1.133273081845092,
+    -0.08817170023269318,
+    -0.3136684434282697,
+    0.8557592193752797,
+    0.21243585554060831,
+    -0.008170907001065583,
+    -0.6039419398446387,
+    -0.08212254366877716,
+    -0.7633256567275769,
+    0.006755901792662376,
+    0.010429943567805,
+    0.011265648162980573
+  ],
+  "metadata": {
+    "model": "ordinary ridge regression on synthetic state-action outcomes",
+    "feature_count": 29,
+    "train_states": 120,
+    "validation_states": 40,
+    "train_rows": 2160,
+    "validation_rows": 720,
+    "selected_alpha": 0.001,
+    "validation_mse": 0.0001413516982829898,
+    "training_and_validation_fit_seconds": 0.04201329199895554,
+    "model_parameter_count": 29,
+    "model_parameter_bytes": 232,
+    "validation_mean_action_regret": 0.003517215634596183,
+    "feature_inputs": [
+      "syndrome-derived noise estimate",
+      "noise estimate standard error",
+      "noisy calibration drift telemetry",
+      "candidate action encodings"
+    ],
+    "oracle_fields_excluded_from_features": true,
+    "training_noise_range": [
+      0.01,
+      0.06
+    ],
+    "limitations": "synthetic simulator-trained surrogate; not an online learner or hardware controller"
+  }
+}

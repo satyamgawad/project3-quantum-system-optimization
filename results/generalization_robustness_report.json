@@ -1,0 +1,1137 @@
+{
+  "by_scenario": {
+    "stable": {
+      "static": {
+        "logical_error_rate": 0.000762939453125,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.000762939453125,
+          "ci95": [
+            0.0004271189371744792,
+            0.0011089324951171868
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.000762939453125,
+          "ci95": [
+            0.00043729146321614586,
+            0.0011088053385416667
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.31191898890904024,
+          "ci95": [
+            0.307303205217634,
+            0.31660470871698293
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.17509907535228594,
+          "ci95": [
+            0.17361526559247606,
+            0.17678280510411776
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "independent": {
+        "logical_error_rate": 0.0017903645833333333,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0017903645833333333,
+          "ci95": [
+            0.0013478597005208333,
+            0.002349853515625
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0004481861650922463,
+          "ci95": [
+            0.0003372439620682811,
+            0.0005898053280465099
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.15113550349296212,
+          "ci95": [
+            0.13880837831218362,
+            0.16317943533845605
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.01374252699222897,
+          "ci95": [
+            0.007378376776641232,
+            0.02015230227502067
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "rule_based": {
+        "logical_error_rate": 0.0004069010416666667,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0004069010416666667,
+          "ci95": [
+            0.0003000895182291667,
+            0.0005341847737630202
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.00010177466726034891,
+          "ci95": [
+            7.632416718766109e-05,
+            0.0001335930035551351
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.20004794063586875,
+          "ci95": [
+            0.18385355259446373,
+            0.21536619930204906
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.06313227257038802,
+          "ci95": [
+            0.05089108747166771,
+            0.07439911665062789
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "coordinated": {
+        "logical_error_rate": 0.0052032470703125,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0052032470703125,
+          "ci95": [
+            0.00325469970703125,
+            0.006998697916666667
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0013045901277393343,
+          "ci95": [
+            0.0008270631335938999,
+            0.0017704140057710944
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.13761343893174052,
+          "ci95": [
+            0.131247590183228,
+            0.14407333090127925
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "learned": {
+        "logical_error_rate": 0.0032501220703125,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0032501220703125,
+          "ci95": [
+            0.0021564483642578128,
+            0.004308064778645833
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0008144335139909654,
+          "ci95": [
+            0.0005363044483373418,
+            0.0010873337253497852
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.14453449977841473,
+          "ci95": [
+            0.13438523208599956,
+            0.15410354399235265
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.007102706979092869,
+          "ci95": [
+            0.0032277785686453874,
+            0.011245270846709489
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      }
+    },
+    "gradual": {
+      "static": {
+        "logical_error_rate": 0.0009613037109375,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0009613037109375,
+          "ci95": [
+            0.0008799235026041666,
+            0.0010477701822916667
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0009613037109375,
+          "ci95": [
+            0.0008748372395833334,
+            0.0010528564453125
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.3146464974539621,
+          "ci95": [
+            0.3135257711864654,
+            0.3158354114350819
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.17585182989418482,
+          "ci95": [
+            0.17577449302412587,
+            0.1759236457838842
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "independent": {
+        "logical_error_rate": 0.00146484375,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.00146484375,
+          "ci95": [
+            0.0012308756510416667,
+            0.0016733805338541667
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.00036659833646944295,
+          "ci95": [
+            0.0003118265725280661,
+            0.0004187995555963029
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.15254343275416046,
+          "ci95": [
+            0.14989246733109735,
+            0.1551788582608751
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.013539111215619681,
+          "ci95": [
+            0.011297108469097051,
+            0.015656701282271437
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "rule_based": {
+        "logical_error_rate": 0.0003458658854166667,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0003458658854166667,
+          "ci95": [
+            0.0002492268880208333,
+            0.0004425048828125
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 8.649909287365351e-05,
+          "ci95": [
+            6.487059034214346e-05,
+            0.00010939940922161632
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.22534385386900405,
+          "ci95": [
+            0.21952371789853484,
+            0.23132514839465368
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.08544890501031843,
+          "ci95": [
+            0.07998963700604174,
+            0.09153612639234293
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "coordinated": {
+        "logical_error_rate": 0.005116780598958333,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.005116780598958333,
+          "ci95": [
+            0.004618326822916667,
+            0.0056304931640625
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0012835197234382471,
+          "ci95": [
+            0.0011645203171374932,
+            0.0014063609633606822
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.1388415780154577,
+          "ci95": [
+            0.13757569564366304,
+            0.14012496613500586
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.00031405510388440714,
+          "ci95": [
+            0.0,
+            0.0006598944235128669
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "learned": {
+        "logical_error_rate": 0.0024820963541666665,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0024820963541666665,
+          "ci95": [
+            0.002069981892903646,
+            0.0028889973958333335
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0006215764104028423,
+          "ci95": [
+            0.0005221701977127734,
+            0.0007287309532732718
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.14593033365169708,
+          "ci95": [
+            0.14392000154819815,
+            0.14803285792401777
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.006604210465310352,
+          "ci95": [
+            0.005024414588911864,
+            0.00860296021069092
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      }
+    },
+    "sudden": {
+      "static": {
+        "logical_error_rate": 0.0019480387369791667,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0019480387369791667,
+          "ci95": [
+            0.001708984375,
+            0.002227783203125
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0019480387369791667,
+          "ci95": [
+            0.0016835530598958333,
+            0.0022328694661458335
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.32821410406203505,
+          "ci95": [
+            0.3249271065848215,
+            0.3322004627046132
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.17933618739420562,
+          "ci95": [
+            0.17903302401544072,
+            0.1796414098962522
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "independent": {
+        "logical_error_rate": 0.0016835530598958333,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0016835530598958333,
+          "ci95": [
+            0.0013173421223958333,
+            0.0020856221516927067
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.00042153344295782377,
+          "ci95": [
+            0.0003297343901285462,
+            0.0005197652864057321
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.15786724284932807,
+          "ci95": [
+            0.15495095059945277,
+            0.16095675423358263
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.009848850557376653,
+          "ci95": [
+            0.0069745059028414776,
+            0.013135323194378939
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "rule_based": {
+        "logical_error_rate": 0.0003814697265625,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0003814697265625,
+          "ci95": [
+            0.00030517578125,
+            0.0004425048828125
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 9.540261635541253e-05,
+          "ci95": [
+            7.759508437798435e-05,
+            0.00011066654446521094
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.2255183606502116,
+          "ci95": [
+            0.22360539110623145,
+            0.2275214462369173
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.07790072237166214,
+          "ci95": [
+            0.07582459973695332,
+            0.08021279328995913
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "coordinated": {
+        "logical_error_rate": 0.0059661865234375,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0059661865234375,
+          "ci95": [
+            0.004867426554361979,
+            0.0069122314453125
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0014998038090528372,
+          "ci95": [
+            0.0012420741754592785,
+            0.0017462975224972156
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.14788691276408691,
+          "ci95": [
+            0.14618419445432443,
+            0.1497315065902016
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.0010243406256122318,
+          "ci95": [
+            0.0005124319882687357,
+            0.0015894696884671943
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "learned": {
+        "logical_error_rate": 0.0020751953125,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0020751953125,
+          "ci95": [
+            0.0018056233723958333,
+            0.002390670776367187
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0005196282629904743,
+          "ci95": [
+            0.00044949769224930793,
+            0.0006051312846856734
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.15110592757715796,
+          "ci95": [
+            0.1501414026029952,
+            0.15212391295559838
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.0032646044726077294,
+          "ci95": [
+            0.0026788470821655394,
+            0.003820602375046699
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      }
+    },
+    "random": {
+      "static": {
+        "logical_error_rate": 0.00091552734375,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.00091552734375,
+          "ci95": [
+            0.0007680257161458334,
+            0.0010732014973958333
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.00091552734375,
+          "ci95": [
+            0.0007680257161458334,
+            0.00106824239095052
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.314017072405134,
+          "ci95": [
+            0.3119889250255767,
+            0.31611690430414113
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.17570420962467762,
+          "ci95": [
+            0.17517064095960705,
+            0.17627817187227465
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "independent": {
+        "logical_error_rate": 0.0015411376953125,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0015411376953125,
+          "ci95": [
+            0.0012664794921875,
+            0.0018107096354166667
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0003856648957128288,
+          "ci95": [
+            0.00031684732279093096,
+            0.000455679618811934
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.15381750270566177,
+          "ci95": [
+            0.14982210396247,
+            0.15782824354415217
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.01443538312688109,
+          "ci95": [
+            0.01190829667384643,
+            0.01671000363564155
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "rule_based": {
+        "logical_error_rate": 0.0003916422526041667,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0003916422526041667,
+          "ci95": [
+            0.0002644856770833333,
+            0.0005137125651041666
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 9.79681499945299e-05,
+          "ci95": [
+            6.484939909637402e-05,
+            0.0001310503217162925
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.2252113748329876,
+          "ci95": [
+            0.21622643668260885,
+            0.23706019830152023
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.08544768878458725,
+          "ci95": [
+            0.07826661612717373,
+            0.09589492693538454
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "coordinated": {
+        "logical_error_rate": 0.005340576171875,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.005340576171875,
+          "ci95": [
+            0.004358545939127605,
+            0.006322352091471353
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0013397075646325654,
+          "ci95": [
+            0.001094491521441038,
+            0.00159027893506835
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.1396141608318796,
+          "ci95": [
+            0.1371711836270177,
+            0.1422332855766213
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.0004307468506311579,
+          "ci95": [
+            0.0,
+            0.0009425423574324554
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "learned": {
+        "logical_error_rate": 0.0022532145182291665,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0022532145182291665,
+          "ci95": [
+            0.0019224802652994793,
+            0.002589035034179687
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0005641122997830152,
+          "ci95": [
+            0.000482585260796569,
+            0.0006520873779496725
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.1476699640354364,
+          "ci95": [
+            0.1437049708582893,
+            0.1513220699621923
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.008172136419123585,
+          "ci95": [
+            0.006602107591673478,
+            0.009741611637453537
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      }
+    },
+    "unseen": {
+      "static": {
+        "logical_error_rate": 0.0035044352213541665,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0035044352213541665,
+          "ci95": [
+            0.0031534830729166665,
+            0.0038604736328125
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0035044352213541665,
+          "ci95": [
+            0.0031534830729166665,
+            0.0038401285807291665
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.3496145557221913,
+          "ci95": [
+            0.3449288359142486,
+            0.35423208781651094
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.19124076228187903,
+          "ci95": [
+            0.18998042558964803,
+            0.19234655281586113
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "independent": {
+        "logical_error_rate": 0.0019989013671875,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0019989013671875,
+          "ci95": [
+            0.0017903645833333333,
+            0.002222824096679687
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0005003989865272224,
+          "ci95": [
+            0.00044928278099693093,
+            0.0005502258157561952
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.1703430131210264,
+          "ci95": [
+            0.16797676311306325,
+            0.1727832676044804
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.013037820205152284,
+          "ci95": [
+            0.01125576971311875,
+            0.014979935697663819
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "rule_based": {
+        "logical_error_rate": 0.0009765625,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0009765625,
+          "ci95": [
+            0.0008748372395833334,
+            0.0010732014973958333
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.00024432156632077606,
+          "ci95": [
+            0.0002188556131426145,
+            0.0002685254411723389
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.23175498430747346,
+          "ci95": [
+            0.2254346427923539,
+            0.23804757505295762
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.07438338983539268,
+          "ci95": [
+            0.06828837254112424,
+            0.07998559473291522
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "coordinated": {
+        "logical_error_rate": 0.00616455078125,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.00616455078125,
+          "ci95": [
+            0.005340576171875,
+            0.006988525390625
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0015496222967756243,
+          "ci95": [
+            0.001346974783707924,
+            0.0017464542506483024
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.15919691697027524,
+          "ci95": [
+            0.15799422501379756,
+            0.16045091511131912
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.0009119888053443877,
+          "ci95": [
+            0.00048059746597320857,
+            0.0013799496937239985
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      },
+      "learned": {
+        "logical_error_rate": 0.0040130615234375,
+        "logical_error_rate_ci95_trajectory_mean": {
+          "clusters": 12,
+          "mean": 0.0040130615234375,
+          "ci95": [
+            0.0036570231119791665,
+            0.004389444986979167
+          ],
+          "replicates": 2000
+        },
+        "circuit_failure_rate_estimate": {
+          "clusters": 12,
+          "mean": 0.0010058409559768635,
+          "ci95": [
+            0.0009139544888844295,
+            0.001099070069266261
+          ],
+          "replicates": 2000
+        },
+        "objective_score": {
+          "clusters": 12,
+          "mean": 0.15779135210572082,
+          "ci95": [
+            0.1565961777316035,
+            0.1590741213138969
+          ],
+          "replicates": 2000
+        },
+        "expected_regret_scoring_only": {
+          "clusters": 12,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "replicates": 2000
+        },
+        "trajectories": 12,
+        "shots": 196608
+      }
+    }
+  },
+  "robustness": [
+    {
+      "policy": "coordinated",
+      "observation_noise_sigma": 0.0,
+      "action_change_fraction_vs_clean": 0.0,
+      "mean_true_objective_regret": 0.0005362262770944369,
+      "mean_predicted_vs_true_score_absolute_error": 0.005388207691887162,
+      "scored_state_windows": 480
+    },
+    {
+      "policy": "learned",
+      "observation_noise_sigma": 0.0,
+      "action_change_fraction_vs_clean": 0.0,
+      "mean_true_objective_regret": 0.005028731667226907,
+      "mean_predicted_vs_true_score_absolute_error": 0.003316076812486394,
+      "scored_state_windows": 480
+    },
+    {
+      "policy": "coordinated",
+      "observation_noise_sigma": 0.002,
+      "action_change_fraction_vs_clean": 0.010416666666666666,
+      "mean_true_objective_regret": 0.0005722668647364906,
+      "mean_predicted_vs_true_score_absolute_error": 0.005446711222518791,
+      "scored_state_windows": 480
+    },
+    {
+      "policy": "learned",
+      "observation_noise_sigma": 0.002,
+      "action_change_fraction_vs_clean": 0.01875,
+      "mean_true_objective_regret": 0.00486488209830012,
+      "mean_predicted_vs_true_score_absolute_error": 0.0034223360086224944,
+      "scored_state_windows": 480
+    },
+    {
+      "policy": "coordinated",
+      "observation_noise_sigma": 0.005,
+      "action_change_fraction_vs_clean": 0.022916666666666665,
+      "mean_true_objective_regret": 0.0007516860018132725,
+      "mean_predicted_vs_true_score_absolute_error": 0.005980197641058787,
+      "scored_state_windows": 480
+    },
+    {
+      "policy": "learned",
+      "observation_noise_sigma": 0.005,
+      "action_change_fraction_vs_clean": 0.04375,
+      "mean_true_objective_regret": 0.0048198347809145356,
+      "mean_predicted_vs_true_score_absolute_error": 0.004001462537749403,
+      "scored_state_windows": 480
+    },
+    {
+      "policy": "coordinated",
+      "observation_noise_sigma": 0.01,
+      "action_change_fraction_vs_clean": 0.03333333333333333,
+      "mean_true_objective_regret": 0.0008274897352663901,
+      "mean_predicted_vs_true_score_absolute_error": 0.0077663011378654775,
+      "scored_state_windows": 480
+    },
+    {
+      "policy": "learned",
+      "observation_noise_sigma": 0.01,
+      "action_change_fraction_vs_clean": 0.08333333333333333,
+      "mean_true_objective_regret": 0.005362583096042359,
+      "mean_predicted_vs_true_score_absolute_error": 0.0052865464393915445,
+      "scored_state_windows": 480
+    }
+  ],
+  "adaptation": {
+    "static": {
+      "trajectory_count": 12,
+      "mean_adaptation_lag_windows": null,
+      "censored_fraction": 1.0,
+      "mean_post_transition_expected_regret": 0.17779239546056833
+    },
+    "independent": {
+      "trajectory_count": 12,
+      "mean_adaptation_lag_windows": 0.1111111111111111,
+      "censored_fraction": 0.25,
+      "mean_post_transition_expected_regret": 0.019697701114753306
+    },
+    "rule_based": {
+      "trajectory_count": 12,
+      "mean_adaptation_lag_windows": null,
+      "censored_fraction": 1.0,
+      "mean_post_transition_expected_regret": 0.14392694156208133
+    },
+    "coordinated": {
+      "trajectory_count": 12,
+      "mean_adaptation_lag_windows": 0.0,
+      "censored_fraction": 0.0,
+      "mean_post_transition_expected_regret": 0.0020486812512244637
+    },
+    "learned": {
+      "trajectory_count": 12,
+      "mean_adaptation_lag_windows": 0.0,
+      "censored_fraction": 0.0,
+      "mean_post_transition_expected_regret": 0.006529208945215459
+    }
+  }
+}

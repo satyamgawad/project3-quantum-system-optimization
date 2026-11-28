@@ -1,0 +1,570 @@
+{
+  "created_utc": "2026-11-15T03:31:58.313623+00:00",
+  "project": "Project 3: AI-Driven Framework for Coordinated Optimization of Quantum Computing Systems",
+  "seed": 20261115,
+  "config": {
+    "project": "Project 3: AI-Driven Framework for Coordinated Optimization of Quantum Computing Systems",
+    "seed": 20261115,
+    "train_trajectories": 120,
+    "validation_trajectories": 40,
+    "test_trajectories_per_scenario": 12,
+    "windows_per_trajectory": 8,
+    "shots_per_window": 2048,
+    "monitor_shots": 256,
+    "scenario_rates": [
+      0.01,
+      0.06
+    ],
+    "unseen_rate": 0.085,
+    "distances": [
+      3,
+      5,
+      7
+    ],
+    "decoder": "pymatching_syndrome",
+    "policies": [
+      "static",
+      "independent",
+      "rule_based",
+      "coordinated",
+      "learned"
+    ],
+    "objective_weights": {
+      "reliability": 0.55,
+      "qec_qubits": 0.17,
+      "circuit_depth": 0.1,
+      "gate_count": 0.08,
+      "calibration": 0.1
+    },
+    "reliability_scale": 0.04,
+    "calibration_monitor_sigma": 0.003,
+    "scenarios": [
+      "stable",
+      "gradual",
+      "sudden",
+      "random",
+      "unseen"
+    ]
+  },
+  "phase": "bounded end-to-end simulation study",
+  "training_split": "independent synthetic states; no held-out scenario outcomes used",
+  "validation_split": "independent synthetic states; selects ridge regularization only",
+  "test_split": "independent trajectory seeds; 12 trajectories per scenario in standard run",
+  "operational_inputs": [
+    "syndrome-derived noise estimate",
+    "its approximate standard error",
+    "noisy calibration-drift telemetry",
+    "circuit descriptors"
+  ],
+  "simulator_truth": "retained in result sidecar fields solely for outcome scoring, adaptation/regret analysis, and oracle diagnostic; never passed to policy choose()",
+  "project1_root": "/Users/satyam/Desktop/Project1",
+  "project2_root": "/Users/satyam/Desktop/Project2",
+  "integration_modules": [
+    "Project1 noise sampler",
+    "Project1 repetition syndrome",
+    "Project1 repetition decoder",
+    "Project1 dynamic noise schedules",
+    "Project2 syndrome-only PyMatching decoder",
+    "Project2 syndrome-rate estimator"
+  ],
+  "learned_policy": {
+    "model": "ordinary ridge regression on synthetic state-action outcomes",
+    "feature_count": 29,
+    "train_states": 120,
+    "validation_states": 40,
+    "train_rows": 2160,
+    "validation_rows": 720,
+    "selected_alpha": 0.001,
+    "validation_mse": 0.0001413516982829898,
+    "training_and_validation_fit_seconds": 0.04201329199895554,
+    "model_parameter_count": 29,
+    "model_parameter_bytes": 232,
+    "validation_mean_action_regret": 0.003517215634596183,
+    "feature_inputs": [
+      "syndrome-derived noise estimate",
+      "noise estimate standard error",
+      "noisy calibration drift telemetry",
+      "candidate action encodings"
+    ],
+    "oracle_fields_excluded_from_features": true,
+    "training_noise_range": [
+      0.01,
+      0.06
+    ],
+    "limitations": "synthetic simulator-trained surrogate; not an online learner or hardware controller"
+  },
+  "validation_action_diagnostics": [
+    {
+      "state_id": "synthetic-0000",
+      "learned_score": 0.12338004825739983,
+      "oracle_action_score": 0.12338004825739983,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0001",
+      "learned_score": 0.12415564907580508,
+      "oracle_action_score": 0.12415564907580508,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0002",
+      "learned_score": 0.12572126923693244,
+      "oracle_action_score": 0.12572126923693244,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0003",
+      "learned_score": 0.17582686001735168,
+      "oracle_action_score": 0.15826665324492223,
+      "regret": 0.01756020677242945,
+      "chosen_action": {
+        "distance": 5,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0004",
+      "learned_score": 0.1243317519530051,
+      "oracle_action_score": 0.1243317519530051,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0005",
+      "learned_score": 0.12784562826506551,
+      "oracle_action_score": 0.12784562826506551,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0006",
+      "learned_score": 0.17126931325370298,
+      "oracle_action_score": 0.14042656824332791,
+      "regret": 0.030842745010375067,
+      "chosen_action": {
+        "distance": 5,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0007",
+      "learned_score": 0.13278358397148785,
+      "oracle_action_score": 0.13278358397148785,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0008",
+      "learned_score": 0.1397754475297796,
+      "oracle_action_score": 0.1397754475297796,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0009",
+      "learned_score": 0.14177242527093523,
+      "oracle_action_score": 0.14177242527093523,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0010",
+      "learned_score": 0.14177415581013106,
+      "oracle_action_score": 0.14177415581013106,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0011",
+      "learned_score": 0.17710799887985684,
+      "oracle_action_score": 0.1625687452733237,
+      "regret": 0.014539253606533131,
+      "chosen_action": {
+        "distance": 5,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0012",
+      "learned_score": 0.1259056410999484,
+      "oracle_action_score": 0.1259056410999484,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0013",
+      "learned_score": 0.1287841809770809,
+      "oracle_action_score": 0.1287841809770809,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0014",
+      "learned_score": 0.12733957626104056,
+      "oracle_action_score": 0.12733957626104056,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0015",
+      "learned_score": 0.12833278156570616,
+      "oracle_action_score": 0.12833278156570616,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0016",
+      "learned_score": 0.12710168288255172,
+      "oracle_action_score": 0.12710168288255172,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0017",
+      "learned_score": 0.12542366880455882,
+      "oracle_action_score": 0.12542366880455882,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0018",
+      "learned_score": 0.12360989112660266,
+      "oracle_action_score": 0.12360989112660266,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0019",
+      "learned_score": 0.13253768766384616,
+      "oracle_action_score": 0.13253768766384616,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0020",
+      "learned_score": 0.14096560765739988,
+      "oracle_action_score": 0.14096560765739988,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0021",
+      "learned_score": 0.12093359130194721,
+      "oracle_action_score": 0.12093359130194721,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0022",
+      "learned_score": 0.17417694391154273,
+      "oracle_action_score": 0.15236614006174398,
+      "regret": 0.02181080384979875,
+      "chosen_action": {
+        "distance": 5,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0023",
+      "learned_score": 0.1256794913456593,
+      "oracle_action_score": 0.1256794913456593,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0024",
+      "learned_score": 0.1363392341427807,
+      "oracle_action_score": 0.1363392341427807,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0025",
+      "learned_score": 0.17269074488383884,
+      "oracle_action_score": 0.14658156872210582,
+      "regret": 0.026109176161733028,
+      "chosen_action": {
+        "distance": 5,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0026",
+      "learned_score": 0.12590543524953196,
+      "oracle_action_score": 0.12590543524953196,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0027",
+      "learned_score": 0.1366619513584138,
+      "oracle_action_score": 0.1366619513584138,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0028",
+      "learned_score": 0.12540878147811915,
+      "oracle_action_score": 0.12540878147811915,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0029",
+      "learned_score": 0.1201593198137197,
+      "oracle_action_score": 0.1201593198137197,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0030",
+      "learned_score": 0.13896069323236873,
+      "oracle_action_score": 0.13896069323236873,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0031",
+      "learned_score": 0.1335249064254037,
+      "oracle_action_score": 0.1335249064254037,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0032",
+      "learned_score": 0.14497902522990097,
+      "oracle_action_score": 0.14497902522990097,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0033",
+      "learned_score": 0.13985911225698666,
+      "oracle_action_score": 0.13985911225698666,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0034",
+      "learned_score": 0.13791739692178737,
+      "oracle_action_score": 0.13791739692178737,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0035",
+      "learned_score": 0.12439618522809635,
+      "oracle_action_score": 0.12439618522809635,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0036",
+      "learned_score": 0.12447910978673364,
+      "oracle_action_score": 0.12447910978673364,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0037",
+      "learned_score": 0.1715551910716502,
+      "oracle_action_score": 0.1417287510886723,
+      "regret": 0.029826439982977904,
+      "chosen_action": {
+        "distance": 5,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0038",
+      "learned_score": 0.1278830648484785,
+      "oracle_action_score": 0.1278830648484785,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    },
+    {
+      "state_id": "synthetic-0039",
+      "learned_score": 0.12597940960596696,
+      "oracle_action_score": 0.12597940960596696,
+      "regret": 0.0,
+      "chosen_action": {
+        "distance": 3,
+        "calibration": "none",
+        "circuit": "exact_cancel"
+      }
+    }
+  ],
+  "uncertainty": "trajectory-cluster bootstrap; 2000 resamples; small number of independent trajectories limits precision",
+  "system": {
+    "python": "3.14.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "logical_cpus": 10,
+    "packages": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "pandas": null,
+      "torch": null,
+      "qiskit": null,
+      "qiskit-aer": null,
+      "scikit-learn": null
+    },
+    "memory_total_bytes": 17179869184,
+    "memory_peak_rss_bytes": 92520448,
+    "wall_runtime_seconds_before_report_write": 2.914171708998765
+  },
+  "limitations": [
+    "all observations and hardware responses are synthetic; no hardware connection or control",
+    "QEC core is single-shot repetition code with phenomenological independent X noise and perfect syndrome measurements",
+    "calibration is an additive synthetic drift model and a small discrete correction menu",
+    "circuit IR is two-qubit and optimization only removes adjacent involutory gate pairs after matrix equivalence checking",
+    "multi-objective weights and reliability scale are preregistered design choices, not universal utility values",
+    "the learned policy is an offline ridge surrogate fit on synthetic training states, not an online or deep learning system",
+    "timings are single-machine Python measurements and are environment-sensitive",
+    "test set has 12 independent trajectories per scenario; uncertainty is exploratory, especially within scenario strata",
+    "approximate transformations, Qiskit/Aer execution, and PyTorch models are not included because unneeded for this bounded prototype and unavailable in the validated environment"
+  ]
+}

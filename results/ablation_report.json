@@ -1,0 +1,38 @@
+{
+  "coordinated": {
+    "mean_true_expected_objective": 0.14481836093262912,
+    "mean_oracle_regret": 0.0005362262770944369,
+    "state_windows": 480,
+    "difference_vs_coordinated": 0.0
+  },
+  "independent": {
+    "mean_true_expected_objective": 0.15720287307498643,
+    "mean_oracle_regret": 0.012920738419451737,
+    "state_windows": 480,
+    "difference_vs_coordinated": 0.012384512142357307
+  },
+  "no_calibration_actions": {
+    "mean_true_expected_objective": 0.14481836093262912,
+    "mean_oracle_regret": 0.0005362262770944369,
+    "state_windows": 480,
+    "difference_vs_coordinated": 0.0
+  },
+  "no_circuit_optimization": {
+    "mean_true_expected_objective": 0.30785898109944515,
+    "mean_oracle_regret": 0.16357684644391052,
+    "state_windows": 480,
+    "difference_vs_coordinated": 0.16304062016681603
+  },
+  "fixed_distance_5": {
+    "mean_true_expected_objective": 0.17383096690643124,
+    "mean_oracle_regret": 0.02954883225089657,
+    "state_windows": 480,
+    "difference_vs_coordinated": 0.02901260597380212
+  },
+  "no_calibration_sensor": {
+    "mean_true_expected_objective": 0.14481836093262912,
+    "mean_oracle_regret": 0.0005362262770944369,
+    "state_windows": 480,
+    "difference_vs_coordinated": 0.0
+  }
+}
