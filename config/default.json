@@ -1,0 +1,25 @@
+{
+  "project": "Project 3: AI-Driven Framework for Coordinated Optimization of Quantum Computing Systems",
+  "seed": 20261115,
+  "train_trajectories": 120,
+  "validation_trajectories": 40,
+  "test_trajectories_per_scenario": 12,
+  "windows_per_trajectory": 8,
+  "shots_per_window": 2048,
+  "monitor_shots": 256,
+  "scenario_rates": [0.01, 0.06],
+  "unseen_rate": 0.085,
+  "distances": [3, 5, 7],
+  "decoder": "pymatching_syndrome",
+  "policies": ["static", "independent", "rule_based", "coordinated", "learned"],
+  "objective_weights": {
+    "reliability": 0.55,
+    "qec_qubits": 0.17,
+    "circuit_depth": 0.10,
+    "gate_count": 0.08,
+    "calibration": 0.10
+  },
+  "reliability_scale": 0.04,
+  "calibration_monitor_sigma": 0.003,
+  "scenarios": ["stable", "gradual", "sudden", "random", "unseen"]
+}
