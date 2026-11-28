@@ -1,0 +1,6 @@
+# Validated against the existing Project 1 macOS arm64 environment (Python 3.14.6).
+numpy==2.5.4
+matplotlib==3.11.2
+PyMatching==2.4.0
+# Project 3 uses stdlib CSV/JSON and NumPy ridge regression; Pandas, Qiskit,
+# Qiskit Aer, PyTorch, and scikit-learn are not required for this bounded study.
