@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#15271f"><title>Project 3 · QSYS Research Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="mark">Q</span><span>QSYS<small>PROJECT 03</small></span></a>
+    <div class="nav-label">RESEARCH CONSOLE</div>
+    <nav><a class="active" href="#overview"><i>◫</i> Overview</a><a href="#comparison"><i>↗</i> Policy comparison</a><a href="#scenarios"><i>⌁</i> Scenarios</a><a href="#robustness"><i>◈</i> Robustness</a><a href="#protocol"><i>☷</i> Protocol &amp; limits</a></nav>
+    <div class="side-state"><span class="live-dot"></span> SIMULATION ONLY<small>No hardware connection</small></div>
+  </aside>
+  <main>
+    <header class="topbar"><div><div class="crumb">RESEARCH / PROJECT 03 / RESULTS</div><h1>Coordinated quantum-system optimization</h1></div><div class="status"><span class="phase"><i></i> PHASE 10 · COMPLETE</span><span class="simtag">SIMULATION</span></div></header>
+    <section class="hero" id="overview"><div class="hero-copy"><div class="eyebrow"><b></b> HELD-OUT POLICY STUDY · 5 SCENARIOS</div><h2>Coordination improves<br>the chosen score.<br><em>The trade-offs matter.</em></h2><p id="heroText">Loading results…</p><div class="hero-links"><a class="button" href="#comparison">Explore results <span>↓</span></a><a class="text-link" href="../documentation/research_report.md">Research report ↗</a></div></div>
+      <div class="hero-art"><div class="ring ring1"></div><div class="ring ring2"></div><div class="hub"><span>JOINT</span><b>◇</b><small>POLICY</small></div><div class="chip c1"><b>QEC</b><small>reliability</small></div><div class="chip c2"><b>CALIBRATION</b><small>synthetic drift</small></div><div class="chip c3"><b>CIRCUIT</b><small>exact transforms</small></div><div class="art-caption">OBSERVE → SELECT → MEASURE</div></div>
+    </section>
+    <section class="kpis" id="kpis"></section>
+    <section class="section" id="comparison"><div class="section-title"><div><div class="eyebrow">01 / PRIMARY COMPARISON</div><h2>One score, several outcomes.</h2></div><p>Policies share observations and test trajectories. Lower is better for loss metrics.</p></div>
+      <div class="panel-grid two"><article class="panel"><div class="panel-head"><div><h3>Weighted objective</h3><p>Trajectory-cluster bootstrap intervals · 2,000 replicates</p></div><span class="unit">SCORE ↓</span></div><div id="objectiveChart" class="chart"></div><div class="chart-note" id="pairedNote"></div></article>
+      <article class="panel"><div class="panel-head"><div><h3>Reliability and resource profile</h3><p>Logical block error and depth-adjusted circuit failure are separate metrics</p></div><span class="unit">TEST SET</span></div><div class="table-wrap"><table id="policyTable"><thead><tr><th>Policy</th><th>Block LER</th><th>Circuit risk*</th><th>Mean d</th><th>Cal. shots</th><th>Decode ms/shot</th><th>Decision ms</th></tr></thead><tbody></tbody></table></div><div class="chart-note">*Circuit risk estimates propagate block failure by circuit depth. Twelve trajectories per scenario limit precision.</div></article></div>
+    </section>
+    <section class="section" id="scenarios"><div class="section-title"><div><div class="eyebrow">02 / DISTRIBUTION SHIFT</div><h2>How policies behave by scenario.</h2></div><p>Unseen noise is held out above the training range. Select a scenario to compare results.</p></div>
+      <article class="panel"><div class="panel-head"><div><h3>Scenario-level objective</h3><p id="scenarioSub">Grouped by independent test trajectory</p></div><label class="select-wrap"><span>SCENARIO</span><select id="scenarioSelect"></select></label></div><div id="scenarioChart" class="chart scenario-chart"></div><div id="scenarioFacts" class="scenario-facts"></div></article>
+      <div class="panel-grid two lower-grid"><article class="panel"><div class="panel-head"><div><h3>Sudden-change response</h3><p>Mean logical block error by acquisition window</p></div><span class="unit">12 TRAJECTORIES</span></div><div id="suddenChart" class="chart line-chart"></div><div class="chart-note">Dashed marker shows the simulated change point at window 4. The series is exploratory.</div></article>
+      <article class="panel"><div class="panel-head"><div><h3>Adaptation lag</h3><p>Windows until two consecutive low-regret decisions after abrupt drift</p></div><span class="unit">SUDDEN TEST</span></div><div id="adaptationChart" class="chart"></div><div class="chart-note">A missing lag is censored at the end of the trajectory.</div></article></div>
+    </section>
+    <section class="section" id="robustness"><div class="section-title"><div><div class="eyebrow">03 / SENSITIVITY &amp; ABLATION</div><h2>Where the system is brittle.</h2></div><p>These checks use the same held-out observed states and score outcomes against simulator truth.</p></div>
+      <div class="panel-grid two"><article class="panel"><div class="panel-head"><div><h3>Noise in observations</h3><p>Fraction of decisions changed from clean input</p></div><span class="unit">PERTURBATION σ</span></div><div id="robustnessChart" class="chart"></div><div class="chart-note">Perturbations are synthetic and applied to the estimated noise rate.</div></article><article class="panel"><div class="panel-head"><div><h3>Component ablations</h3><p>Mean true expected objective when each capability is removed</p></div><span class="unit">LOWER IS BETTER</span></div><div id="ablationChart" class="chart"></div><div class="chart-note" id="ablationNote"></div></article></div>
+    </section>
+    <section class="section" id="protocol"><div class="section-title"><div><div class="eyebrow">04 / STUDY PROTOCOL</div><h2>Read the limits with the result.</h2></div><p>This is a reproducible prototype study, not a hardware benchmark.</p></div>
+      <div class="protocol-grid"><article class="panel protocol-card"><span class="protocol-number">01</span><h3>Train · validate · test</h3><p id="splitText"></p></article><article class="panel protocol-card"><span class="protocol-number">02</span><h3>Observable inputs</h3><p>Syndrome-derived error estimate, estimate uncertainty, noisy synthetic calibration telemetry, and circuit descriptors. Simulator truth is scoring-only.</p></article><article class="panel protocol-card"><span class="protocol-number">03</span><h3>Paired uncertainty</h3><p>Trajectory-cluster bootstrap preserves repeated windows. Scenario intervals are exploratory with 12 independent trajectories each.</p></article><article class="panel protocol-card limit"><span class="protocol-number">!</span><h3>Scope boundary</h3><p>Single-shot repetition code, independent X noise, perfect syndromes, additive synthetic calibration drift, and a tiny two-qubit circuit IR. No real hardware access.</p></article></div>
+      <article class="panel weight-panel"><div><div class="eyebrow">PREDECLARED OBJECTIVE</div><h3>Trade reliability against resource use.</h3><p>Weights are explicit in <code>config/default.json</code>; different priorities can change the ranking.</p></div><div id="weightList" class="weights"></div></article>
+      <div class="deliverables"><a href="../results/policy_comparison_report.json">Comparison report ↗</a><a href="../results/policy_windows.csv">Window-level data ↗</a><a href="../results/generalization_robustness_report.json">Robustness report ↗</a><a href="../documentation/limitations.md">Limitations ↗</a><a href="../documentation/methodology.md">Methodology ↗</a></div>
+    </section>
+    <footer><span>QSYS / PROJECT 03</span><span>PYTHON · NUMPY · STIM · PYMATCHING</span><span id="runStamp"></span></footer>
+  </main>
+</div>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
